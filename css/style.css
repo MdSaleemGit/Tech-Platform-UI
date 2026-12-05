@@ -1,0 +1,216 @@
+* {
+    font-family: "Inter", sans-serif;
+}
+
+.whatsappbtn {
+    border: 1px solid #27AE60;
+    color: #27AE60;
+    padding: 10px 18px;
+    font-size: 16px;
+
+
+}
+
+.whatsappbtn:hover {
+    border: 1px solid #27AE60;
+
+}
+
+.callus {
+    color: white;
+    padding: 10px 18px;
+    font-size: 16px;
+    background: linear-gradient(to right, #0ACEFE, #2699FB);
+}
+
+.headerSection{
+    z-index: 1030;
+    position: sticky;
+    top: 0;
+}
+/* carousel changes made as it was looking to big */
+.carousel-inner{
+height: 350px;
+}
+.carousel-item{
+    height: 100%;
+}
+.carousel-item img{
+    height: 100%;
+    object-fit: cover;
+    background-repeat: no-repeat;
+}
+
+.bannerContent h1 {
+    font-size: 52px;
+    font-weight: 700;
+}
+
+.bannerContent h1 span {
+    color: #0ACEFE;
+    background: url("../images/Vector63.png") no-repeat bottom;
+}
+
+.bannerContent p {
+    font-size: 22px;
+}
+
+.bannerContent ul {
+    list-style: none;
+}
+
+.bannerContent ul li i {
+    color: #0ACEFE;
+    margin-right: 10px;
+}
+
+.bannerContent ul li {
+    font-size: 22px;
+}
+
+.bannerContentbtn button {
+    width: 50%;
+    padding: 10px 0px;
+    border-radius: 5px;
+}
+
+.bannerContentbtn button:first-child {
+    color: white;
+    border: none;
+    background: linear-gradient(to right, #0ACEFE, #2699FB);
+
+}
+
+.bannerContentbtn button dwnldbtn {
+    border: 1px solid black !important;
+}
+
+.bannerform{
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.bannerform h3{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.counterSection h2{
+    font-size: 30px;
+    font-weight: 700;
+    color: #0ACEFE;
+}
+
+.counterSection p{
+    font-size: 18px;
+}
+
+.highlights-section {
+    background-color: #F7FAFF;
+}
+
+.highlights-section h2{
+    color: #0A2134;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.highlights-section p{
+    font-size: 18px;
+}
+.highlightItems h4{
+    font-size: 20px;
+    font-weight: 600;
+}
+.highlightItems p{
+    font-size: 15px;
+}
+
+.tabitemscontent ul {
+    list-style: none;
+}
+
+.tab-content .fa-circle-check{
+    color: #0ACEFE;
+}
+
+
+.tabmysystem .nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    color: black;
+    background-color:#F2F4F7;
+    border-bottom: 3px solid rgb(109, 139, 189);
+    border-radius: 0px;
+}
+
+.certificatecontent{
+    border-radius: 10px;
+}
+
+.certficateimage{
+    margin-left: 100px;
+}
+
+.startsecContent{
+    background-image: url();
+}
+
+
+
+.startsecContent {
+    border-radius: 16px;
+    background: #0ACEFE;
+    background-image: url('/images/image_145.png');
+    background-position: center;
+    text-align: center;
+    background-repeat: no-repeat;
+}
+
+.startsecContent div h1,.startsecContent div h4 , .startsecContent div p{
+    color: white;
+    font-weight: bold;
+}
+
+.startsecContent div button{
+    background-color: white;
+    color: black;
+    font-size: 20px;
+    border: none;
+    padding: 10px;
+    margin-top: 20px;
+
+}
+
+.companyimage{
+    width: 100%;
+}
+
+ .footer{
+    background-color: #0A2134;
+    padding: 30px 0;
+ }
+ .footer .container > div:first-child{
+    width: 150px;
+    margin: auto;
+ }
+
+ .footer .container > div:first-child img{
+    width: 100%;
+ }
+ .footer .container p{
+    text-align: center;
+    color:white;
+    width: 60%;
+    margin: auto;
+    padding: 20px 0;
+ }
+
+  .footer .end{
+    text-align: center;
+    color: white;
+    border-top: 2px solid white;
+    padding-top: 30px;
+ }
+ .footer .end a{
+    color: white;
+    text-decoration: underline;
+ }

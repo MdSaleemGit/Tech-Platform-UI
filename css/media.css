@@ -1,0 +1,94 @@
+@media only screen and (min-width:200px) and (max-width:575px) {
+    .btn-outer {
+        position: fixed;
+        bottom: 0px;
+        left: 0;
+        width: 100% ;
+        justify-content: center !important;
+        background-color: white;
+        padding: 5px 0px;
+
+    }
+
+    .whatsappbtn,
+    .callus {
+        padding: 6px 12px;
+        font-size: 10px;
+
+    }
+
+    .bannerContent h1 {
+        font-size: 29px !important;
+        font-weight: 700 !important;
+        text-align: center;
+
+    }
+
+    .bannerContent p,
+    .bannerContent ul li {
+        font-size: 15px;
+    }
+
+    .bannerContentbtn {
+        flex-direction: column;
+    }
+
+    .bannerContentbtn button {
+        width: 100%;
+            padding: 5px 0px;
+    }
+
+    .bannerform{
+    padding: 20px;
+}
+
+.counterSection h2{
+    font-size: 17px;
+}
+
+.counterSection p{
+    font-size: 12px;
+}
+
+.highlights-section h2{
+    font-size: 28px;
+}
+
+/* .companyimage{
+    width: 40%;
+} */
+
+.certficateimage{
+    margin-left: 100px;
+    width: 50%;
+    height: 50%;
+}
+
+
+ .footer .container > div:first-child img{
+    width: 60%;
+ }
+ .footer .container p{
+    width: 60%;
+    font-size: 10px;
+    padding: 10px 0;
+ }
+
+  .footer .end{
+       font-size: 10px;
+    padding-top: 10px;
+ }
+
+}
+
+
+@media (min-width: 1200px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl {
+        max-width: 1140px;
+    }
+}
